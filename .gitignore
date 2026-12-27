@@ -1,0 +1,6 @@
+.claude-flow/
+.gstack/
+.claude/
+.DS_Store
+*.log
+.env*
