@@ -85,8 +85,8 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 .navlinks a:not(.btn):hover{opacity:1;background-size:100% 1px}
 .navlinks .btn{padding:10px 18px;min-height:42px;font-size:13px}
 .navlinks .btn{white-space:nowrap}
-@media(max-width:480px){.navlinks .nav-precos{display:none!important}.brand b{font-size:17px}}
-@media(max-width:960px){.navlinks a:not(.btn):not(.nav-precos){display:none}.brand span{display:none}}
+@media(max-width:480px){.navlinks .nav-precos{display:none!important}.brand b{font-size:17px}.navlinks{gap:16px!important}.navlinks .nav-fb{font-size:11px}.nav-cta .longo{display:none}}
+@media(max-width:960px){.navlinks a:not(.btn):not(.nav-precos):not(.nav-fb){display:none}.brand span{display:none}}
 
 /* HERO */
 .hero{position:relative;background:var(--ink);color:var(--paper);min-height:min(100vh,920px);display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
@@ -197,6 +197,15 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 .test .spec{margin-top:10px;font-family:var(--mono);font-size:12px;color:#3d3a34;line-height:1.7}
 .test p{font-size:14px;color:var(--muted);margin-top:6px}
 @media(max-width:900px){.tests{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:18px;padding-bottom:12px;margin-right:-24px;padding-right:24px}.test{flex:0 0 82%;scroll-snap-align:start}}
+
+/* FEEDBACKS */
+.fbs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;list-style:none}
+.fb{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);padding:28px}
+.fb blockquote{font-family:var(--serif);font-size:21px;line-height:1.35;letter-spacing:-.01em;flex:1}
+.fb b{display:block;margin-top:24px;font-size:16px}
+.fb .moto{font-size:14px;color:var(--muted)}
+.fb .origem{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--brass-txt)}
+@media(max-width:900px){.fbs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding-bottom:12px;margin-right:-24px;padding-right:24px}.fb{flex:0 0 84%;scroll-snap-align:start}}
 
 /* SOBRE */
 .sobre-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:72px;align-items:center}
@@ -417,8 +426,8 @@ section.block{padding:clamp(96px,12vw,160px) 0}
   <div class="wrap">
     <a class="brand" href="#top"><img src="img/logo-96.png" width="36" height="36" alt="AutoMoto Connection"><div><b>Mário Linhares</b><span>AutoMoto Connection</span></div></a>
     <div class="navlinks">
-      <a href="#sobre">Sobre</a><a href="#testes">Vídeos</a><a href="#metodo">Método</a><a href="#role" class="nav-precos">Rolê</a><a href="#marcas">Parcerias</a>
-      <a class="nav-cta" href="https://wa.me/5521964191980?text=Ol%C3%A1%20M%C3%A1rio!%20Vim%20pelo%20site." target="_blank" rel="noopener">Falar com o Mário</a>
+      <a href="#sobre">Sobre</a><a href="#testes">Vídeos</a><a href="#feedbacks" class="nav-fb">Feedbacks</a><a href="#metodo">Método</a><a href="#role" class="nav-precos">Rolê</a><a href="#marcas">Parcerias</a>
+      <a class="nav-cta" href="https://wa.me/5521964191980?text=Ol%C3%A1%20M%C3%A1rio!%20Vim%20pelo%20site." target="_blank" rel="noopener" aria-label="Falar com o Mário no WhatsApp">Falar<span class="longo"> com o Mário</span></a>
     </div>
   </div>
 </nav>
@@ -534,6 +543,17 @@ section.block{padding:clamp(96px,12vw,160px) 0}
     <a class="test reveal" href="testes/zontes-t501/"><div class="th"><img src="img/testes/zontes-t501.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Lançamento da Zontes T501 comentado por Mário Linhares"><span class="badge">Lançamento · nov/2026</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="meta">Trail · 500 cc</div><h3>Zontes T501</h3><div class="spec">499 cc · 47 cv · R$ 39.970 no lançamento</div></a>
     <a class="test reveal" href="testes/centro-de-treinamento-triumph/"><div class="th"><img src="img/testes/centro-de-treinamento-triumph.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Mário Linhares no Centro de Treinamento da Triumph" ><span class="badge">Bastidores · nov/2026</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="meta">Pós-venda</div><h3>Centro de Treinamento Triumph</h3><div class="spec">Revisão é só óleo e filtro? Fui ver de perto.</div></a>
   </div>
+</div></section>
+
+<section class="block" id="feedbacks"><div class="wrap">
+  <div class="head reveal">
+    <div><span class="kicker">Feedbacks reais</span><h2>Quem comprou, <em>conta</em>.</h2></div>
+  </div>
+  <ul class="fbs">
+    <li class="fb reveal"><blockquote>“Resumo do elogio, fiel ao que a pessoa disse.”</blockquote><b>Nome da pessoa</b><span class="moto">Modelo da moto (Triumph) · ano</span><span class="origem">Instagram</span></li>
+    <li class="fb reveal"><blockquote>“Resumo do elogio, fiel ao que a pessoa disse.”</blockquote><b>Nome da pessoa</b><span class="moto">Modelo da moto (Triumph) · ano</span><span class="origem">YouTube</span></li>
+    <li class="fb reveal"><blockquote>“Resumo do elogio, fiel ao que a pessoa disse.”</blockquote><b>Nome da pessoa</b><span class="moto">Modelo da moto (Outra marca) · ano</span><span class="origem">YouTube</span></li>
+  </ul>
 </div></section>
 
 <section class="block metodo" id="sobre" style="background:var(--paper)"><div class="wrap">
